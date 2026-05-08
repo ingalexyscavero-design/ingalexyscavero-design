@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Alexys 👋
 
-<!--
-**ingalexyscavero-design/ingalexyscavero-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer focused on AI-assisted development, automation and modern web experiences.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- Founder of Conecta Systems
+- Building modern web applications
+- Exploring AI workflows & automation
+- Focused on scalable digital solutions
+
+---
+
+## ⚡ Tech Stack
+
+- React
+- TailwindCSS
+- JavaScript
+- Node.js
+- Git & GitHub
+- AI-assisted development
+
+---
+
+## 📌 Current Focus
+
+- Modern web development
+- AI-enhanced workflows
+- Scalable business solutions
+- Automation systems
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn
+- Future Conecta Systems Website
